@@ -26,4 +26,4 @@ Podemos atualizar esta política de privacidade periodicamente para refletir alt
 
 ## Contato
 
-Se você tiver perguntas ou preocupações sobre esta política de privacidade ou sobre como seus dados são usados, entre em contato conosco em [seu endereço de e-mail aqui].
+Se você tiver perguntas ou preocupações sobre esta política de privacidade ou sobre como seus dados são usados, entre em contato conosco em laboratoriolaica@gmail.com.
